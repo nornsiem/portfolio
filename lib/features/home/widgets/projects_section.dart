@@ -8,26 +8,6 @@ import 'package:url_launcher/url_launcher.dart';
 class ProjectsSection extends StatelessWidget {
   const ProjectsSection({super.key});
 
-  final List<Map<String, dynamic>> projects = const [
-    {
-      'title': 'E-Commerce App',
-      'description':
-          'Full-featured e-commerce application with Flutter and Firebase',
-      'image': 'ecommerce',
-      'technologies': ['Flutter', 'Dart', 'Firebase', 'Stripe'],
-      'github': 'https://github.com/yourusername/ecommerce-app',
-      'live': 'https://play.google.com/store/apps/details?id=yourapp',
-    },
-    {
-      'title': 'Task Management System',
-      'description': 'Enterprise task management with Java Spring Boot backend',
-      'image': 'assets/images/projects/las-school.png',
-      'technologies': ['Java', 'Spring Boot', 'React.js', 'PostgreSQL'],
-      'github': 'https://github.com/yourusername/task-manager',
-      'live': 'https://las-school.nonsiem.workers.dev/',
-    },
-  ];
-
   @override
   Widget build(BuildContext context) {
     return Container(

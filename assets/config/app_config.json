@@ -27,7 +27,7 @@
       "image": "assets/images/projects/topup-game.png",
       "description": "Gaming top-up e-commerce platform with fast game purchases, multiple game support, and secure payment integration",
       "technologies": ["Flutter", "Dart", "Firebase"],
-      "gitlab": "https://github.com/your-repo/portfolio",
+      "gitlab": "https://github.com/nornsiem",
       "live_demo": "https://kantumruystore.nonsiem.workers.dev/"
     },
     {
@@ -35,7 +35,7 @@
       "image": "assets/images/projects/las-school.png",
       "description": "Responsive school management website with academic programs, activities, announcements, and bilingual Khmer-English support",
       "technologies": ["Flutter"],
-      "gitlab": "https://github.com/your-repo/portfolio",
+      "gitlab": "https://github.com/nornsiem",
       "live_demo": "https://las-school.nonsiem.workers.dev/"
     }
   ],
